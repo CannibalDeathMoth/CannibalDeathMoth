@@ -9,8 +9,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p>♡˚ Ɯᥱℓc𖹭mᥱ</p>
-      <p>˚ · • ── ── ── • · ˚</p>
+      <p>𓄃 Ɯᥱℓc𖹭mᥱ</p>
+      <p>>-;;⁠;⁠;€ᐷ</p>
       <details>
         <summary>▸ ⍺ხ𖹭ut mᥱ </summary>
         <p>
