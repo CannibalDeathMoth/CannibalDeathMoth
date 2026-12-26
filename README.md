@@ -35,5 +35,5 @@
 </table>
 
 <p align="center">
-  <img src="https://img.pixelvault.dev/playground/tmp_tcrrcywh0s2f.png" width="80%" />
+  <img src="https://www.image2url.com/r2/default/gifs/1798328449604-8ce8c2b6-88ca-4e13-8813-8a8ffaab2ac4.gif" width="80%" />
 </p>
