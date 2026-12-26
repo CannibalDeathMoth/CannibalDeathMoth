@@ -24,7 +24,7 @@
         <summary>▸ ᑯnเ / ხყf </summary>
         <p>
           <strong>ხყf:</strong> not a roleplay acc · i mirror energy easily · slow replies = overthink · tone indicators appreciated.<br><br>
-          <strong>ᑯnเ:</strong> basic dni criteria · disrespecting pronouns/labels or aroace/gay identities · Sam Wilson Haters.
+          <strong>ᑯnเ:</strong> basic dni criteria · disrespecting pronouns/labels or identities · Marvel Haters.
         </p>
       </details>
     </td>
