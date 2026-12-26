@@ -23,7 +23,7 @@
       <details>
         <summary>▸ ᑯnเ / ხყf </summary>
         <p>
-          <strong>ხყf:</strong> not a roleplay acc · i mirror energy easily · slow replies = overthink · tone indicators appreciated.<br><br>
+          <strong>ხყf:</strong> not a roleplay acc · i mirror energy easily · slow replies = overthink · tone indicators appreciated  ·  </strong>IMPORTANT. TW : CANNIBALISM<strong>Sometimes, during extreme depression or nervous episodes, I'm tempted to commit self-cannibalism. I won't mention it to anyone, but there are people who always ask for videos or things like that.<br><br>
           <strong>ᑯnเ:</strong> basic dni criteria · disrespecting pronouns/labels or identities · Marvel Haters.
         </p>
       </details>
