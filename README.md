@@ -29,7 +29,7 @@
       </details>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.pixelvault.dev/playground/tmp_ois7d5a3vy9s.png" width="100%"/>
+      <img src="https://i.postimg.cc/J0jHStFV/Untitled251-20261226170258.png" width="100%"/>
     </td>
   </tr>
 </table>
